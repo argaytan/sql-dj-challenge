@@ -69,9 +69,7 @@ sql-dj-challenge/
 
 ## Video companion
 
-This repository accompanies a beginner-friendly SQL tutorial that teaches each concept with a DJ-stage analogy and a hands-on demonstration.
-
-After publishing the video, add its YouTube link here so viewers can move easily between the explanation and the runnable code.
+[This repository accompanies a beginner-friendly SQL tutorial that teaches each concept with a DJ-stage analogy and a hands-on demonstration.](https://youtu.be/N_jahaX9NGo)
 
 ## License
 
